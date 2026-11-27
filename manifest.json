@@ -1,16 +1,16 @@
 {
-  "slug": "meu-jogo",
-  "title": "Nome do meu jogo",
-  "author": "Seu nome",
-  "authorClass": "Sua turma",
-  "discipline": "Matemática",
-  "grades": ["6º", "7º"],
-  "tags": ["palavra-chave", "outra-palavra"],
-  "description": "Uma frase curta que explica o que o jogo ensina.",
-  "instructions": "Como jogar, em uma ou duas frases.",
-  "duration": 5,
+  "slug": "orgaos-em-acao",
+  "title": "Órgãos em Ação",
+  "author": "Heloisa",
+  "authorClass": "8º ano A",
+  "discipline": "Ciências",
+  "grades": ["6º ano", "7º ano", "8º ano", "9º ano"],
+  "tags": ["corpo humano", "órgãos", "ciências", "quiz", "saúde"],
+  "description": "Quiz educativo sobre os órgãos do corpo humano e suas funções. O jogador responde perguntas, ganha pontos a cada acerto e perde uma vida a cada erro. São 8 rodadas com dificuldade crescente.",
+  "instructions": "Leia a pergunta e toque na resposta que você acha correta. Cada acerto vale 1 ponto. Cada erro tira uma vida (você tem 3). Se perder todas as vidas, o jogo termina antes. Ao final, veja sua pontuação e jogue de novo para melhorar.",
+  "duration": "2-4 minutos",
   "version": "1.0.0",
   "entry": "index.html",
   "cover": "cover.svg",
-  "createdAt": "2026-11-02"
+  "createdAt": "2026-11-27"
 }
